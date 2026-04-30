@@ -1,0 +1,6 @@
+interface:
+  display_name: "MCoding"
+  short_description: "Coordinate coding and PR review agents"
+  default_prompt: "Use $mcoding to coordinate a coding agent and review agent through a GitHub PR review loop."
+policy:
+  allow_implicit_invocation: true
